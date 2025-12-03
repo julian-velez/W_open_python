@@ -10,3 +10,4 @@ with open("ejemplo.txt", "w") as archivo:
 
     # Imprime un mensaje indicando que todo salió bien
     print("Archivo creado y texto escrito exitosamente.")
+
